@@ -1,4 +1,4 @@
-* [Home](https://github.com/Aitorcay/RPClass/wiki/RPClass)
+* [RPClass](https://github.com/Aitorcay/RPClass/wiki/RPClass)
 
 **Instalación del proyecto:**
 
