@@ -13,9 +13,9 @@ Simplemente será necesario rellenar el nombre de la prueba y las preguntas. Cad
 
 El siguiente paso, una vez rellenado el fichero, será cargarlo desde el panel de pruebas de la correspondiente clase. Las pruebas van asociadas a clases concretas.
 
-<img src="https://github.com/Aitorcay/RPClass/blob/modelo/wiki/contestAdd.PNG" width="260">
-<img src="https://github.com/Aitorcay/RPClass/blob/modelo/wiki/contestAdded.PNG" width="260">
-<img src="https://github.com/Aitorcay/RPClass/blob/modelo/wiki/contestCreated.PNG" width="260">
+<img src="https://github.com/Aitorcay/RPClass/blob/modelo/wiki/contestAdd.PNG" width="245">
+<img src="https://github.com/Aitorcay/RPClass/blob/modelo/wiki/contestAdded.PNG" width="245">
+<img src="https://github.com/Aitorcay/RPClass/blob/modelo/wiki/contestCreated.PNG" width="245">
 
 Tras procesarse el fichero se mostrará la prueba en el contenedor. Al hacer click sobre ella navegaremos hasta la vista de pruebas y se mostrará la información completa de la misma.
 
