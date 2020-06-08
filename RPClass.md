@@ -1,4 +1,3 @@
-# RPClass
 Trabajo de Fin de Máster, curso 2019-20, Facultad de Informática UCM
 
 ## Contenido
