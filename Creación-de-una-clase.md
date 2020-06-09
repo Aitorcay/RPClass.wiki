@@ -1,11 +1,35 @@
 Para la creación de una nueva clase será necesario rellenar el correspondiente fichero JSON.
 Se proporcionan una plantilla y un ejemplo junto con el proyecto.
 
-![Plantilla de fichero de clase](https://github.com/Aitorcay/RPClass/blob/modelo/wiki/classTemplate.PNG)
+```json
+{
+    "nombreClase": "escribe aqui el nombre de la clase",
+    "alumnos": [
+	{
+		"nombre": "escribe aqui el nombre del estudiante",
+		"apellidos": "escribe aqui los apellidos del estudiante"
+	}
+    ]
+}
+```
 
 Simplemente será necesario rellenar el nombre de la clase y los nombre y apellidos de los alumnos. Una clase podrá incluir tantos alumnos como se desee, separados entre sí por comas.
 
-![Ejemplo de fichero de clase](https://github.com/Aitorcay/RPClass/blob/modelo/wiki/classExample.PNG)
+```json
+{
+    "nombreClase": "Clase de ejemplo",
+    "alumnos": [
+	{
+		"nombre": "Gloria",
+		"apellidos": "Cebrian Pereiro"
+	},
+	{
+		"nombre": "Agustín",
+		"apellidos": "Grande Borrego"
+	}
+    ]
+}
+```
 
 El siguiente paso, una vez rellenado el fichero, será cargarlo desde la vista de clases. Solamente las cuentas de los docentes tienen acceso a esta funcionalidad.
 
