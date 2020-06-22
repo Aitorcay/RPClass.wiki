@@ -1,5 +1,5 @@
 Para la creación de una nueva prueba será necesario rellenar el correspondiente fichero JSON.
-Se proporcionan una plantilla y un ejemplo junto con el proyecto.
+Se proporcionan una [plantilla](https://github.com/Aitorcay/RPClass/blob/master/templates/plantilla_prueba.json) y un [ejemplo](https://github.com/Aitorcay/RPClass/blob/master/templates/ejemplo_prueba.json) junto con el proyecto.
 
 ```json
 {
