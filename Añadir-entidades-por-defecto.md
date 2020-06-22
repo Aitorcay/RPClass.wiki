@@ -1,4 +1,4 @@
-Al lanzar la aplicación se carga la información contenida en RPClass/plantilla/src/main/resources/import.sql. Desde este fichero podemos añadir entidades que se insertarán en las correspondientes tablas de las bases de datos al comienzo de la ejecución.
+Al lanzar la aplicación se carga la información contenida en [import.sql](https://github.com/Aitorcay/RPClass/blob/master/plantilla/src/main/resources/import.sql). Desde este fichero podemos añadir entidades que se insertarán en las correspondientes tablas de las bases de datos al comienzo de la ejecución.
 
 * Creación de un nuevo usuario:  para distinguir entre el perfil de docente y de un estudiante se utiliza el campo "roles". El valor en los campos relacionados con los logros y el progreso no importa en el caso de los docentes ya que no se utilizan (rellenar a 0 por comodidad).
 ```sql
