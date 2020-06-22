@@ -40,4 +40,4 @@ server.dbname.0=iwdb
 server.remote_open=true
 ```
 
-En caso de que se desee incluir en la base de datos información por defecto puede utilizarse el fichero [application-externaldb.properties](https://github.com/Aitorcay/RPClass/blob/master/plantilla/src/main/resources/application-externaldb.properties). Este cargará su contenido al iniciarse la aplicación si es correcto y respeta las restricciones definidas por el modelo de datos.
+En caso de que se desee incluir en la base de datos información por defecto puede utilizarse el fichero [import.sql](https://github.com/Aitorcay/RPClass/blob/master/plantilla/src/main/resources/import.sql). Este cargará su contenido al iniciarse la aplicación si es correcto y respeta las restricciones definidas por el modelo de datos.
