@@ -3,6 +3,7 @@
 **Instalación del proyecto:**
 
 * [Configuración inicial](https://github.com/Aitorcay/RPClass/wiki/Configuraci%C3%B3n-inicial)
+* [Ejecución desde Eclipse](https://github.com/Aitorcay/RPClass/wiki/Ejecuci%C3%B3n-desde-Eclipse)
 
 **Instrucciones de implementación:**
 
